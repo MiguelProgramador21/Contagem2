@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+  </head>
+  <body>
+    
+    <p id="tempo">Contagem</p>
+    <button onclick="ativar()" id="btn">Iniciar</button>
+    <button id="btn2" onclick="secret()">Secreto</button>
+    <style>
+      #tempo{
+        background: black;
+        color: white;
+        font-size: 5vh;
+        text-align: center;
+      }
+      
+      #btn{
+        border-radius: 5px;
+        color: green;
+        background: white;
+        height: 100px;
+        width: 200px;
+        font-size: 50px;
+      }
+      
+      #btn2{
+        background: none;
+        font-size: 1px;
+        border: none;
+      }
+      
+      body {
+        background: purple;
+      }
+    </style>
+    <script>
+       let contador = 30
+      
+      function ativar() {
+        const intervalo = setInterval (function () {
+          contador--;
+          tempo.innerHTML = contador;
+          
+          if (contador === 0) {
+            clearInterval(intervalo);
+            alert("Se inscreva!");
+            
+            window.location.href = "https://youtube.com/@StashCururu02/"
+          }
+        }, 1000);
+      }
+      
+      function secret() {
+        alert("Espera a contagem cabeçudo");
+      }
+    </script>
+    
+  </body>
+  </html>
